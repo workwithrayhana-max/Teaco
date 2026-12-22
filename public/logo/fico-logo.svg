@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 120" fill="none" role="img" aria-label="Fico Tea Logo">
+  <defs>
+    <radialGradient id="ficoEmblemGrad" cx="45%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#D94832" />
+      <stop offset="55%" stop-color="#A93632" />
+      <stop offset="100%" stop-color="#741F24" />
+    </radialGradient>
+  </defs>
+  <!-- Three green tea leaves at the crown -->
+  <path d="M90 28 C84 15, 76 11, 69 13 C75 21, 82 27, 90 28 Z" fill="#4A8B46" stroke="#23472B" stroke-width="1" />
+  <path d="M90 28 C88 13, 92 4, 96 2 C98 11, 96 20, 90 28 Z" fill="#5BA153" stroke="#23472B" stroke-width="1" />
+  <path d="M90 28 C97 17, 106 13, 113 16 C105 23, 98 27, 90 28 Z" fill="#315C3B" stroke="#23472B" stroke-width="1" />
+  <!-- Heart/leaf badge with golden outline -->
+  <path
+    d="M90 31 C70 22, 34 26, 30 56 C27 80, 56 105, 90 107 C124 105, 153 80, 150 56 C146 26, 110 22, 90 31 Z"
+    fill="url(#ficoEmblemGrad)"
+    stroke="#D9A34A"
+    stroke-width="3.2"
+  />
+  <!-- Brand wordmark -->
+  <text
+    x="90"
+    y="76"
+    text-anchor="middle"
+    fill="#FFFDF9"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-style="italic"
+    font-weight="700"
+    font-size="40"
+    letter-spacing="-0.5"
+  >Fico</text>
+  <text
+    x="112"
+    y="94"
+    text-anchor="middle"
+    fill="#FFFDF9"
+    font-family="system-ui, -apple-system, sans-serif"
+    font-weight="700"
+    font-size="13"
+    letter-spacing="2.2"
+  >TEA</text>
+</svg>
